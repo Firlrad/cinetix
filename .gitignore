@@ -1,0 +1,32 @@
+# Dependencies Backend (Laravel)
+/backend/vendor/
+/backend/node_modules/
+/backend/public/build/
+/backend/public/hot
+/backend/public/storage
+
+# File Rahasia & Kredensial (Password DB & Midtrans Server Key)
+.env
+.env.*
+!.env.example
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+
+# Cache, Log & Storage Laravel
+/backend/storage/*.key
+/backend/storage/logs/*.log
+/backend/bootstrap/cache/*.php
+/backend/.phpunit.result.cache
+
+# Konfigurasi Editor (VS Code / JetBrains)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File Sistem Operasi (Windows & macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
